@@ -1,10 +1,11 @@
 import './style.css';
 import { Player } from './player';
 import { initInputHandler } from './input';
-import { CANVAS_WIDTH, CANVAS_HEIGHT, COIN_SIZE } from './constants';
-import { platforms, coinPositions } from './level';
+import { CANVAS_WIDTH, CANVAS_HEIGHT } from './constants';
+import { platforms, coinPositions, enemyPositions } from './level';
 import { Rect } from './types';
 import { Coin } from './coin';
+import { Enemy } from './enemy';
 
 const canvas = document.getElementById('game-canvas') as HTMLCanvasElement;
 const ctx = canvas.getContext('2d');
@@ -20,6 +21,7 @@ initInputHandler();
 
 const player = new Player(100, 100);
 let coins: Coin[] = coinPositions.map(pos => new Coin(pos.x, pos.y));
+const enemies: Enemy[] = enemyPositions.map(pos => new Enemy(pos.x, pos.y));
 
 function checkCollision(a: Rect, b: Rect): boolean {
     return a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
@@ -49,6 +51,10 @@ function drawCoins(context: CanvasRenderingContext2D) {
     coins.forEach(coin => coin.draw(context));
 }
 
+function drawEnemies(context: CanvasRenderingContext2D) {
+    enemies.forEach(enemy => enemy.draw(context));
+}
+
 function drawUI(context: CanvasRenderingContext2D) {
     context.fillStyle = 'white';
     context.font = '24px Arial';
@@ -60,6 +66,7 @@ function gameLoop() {
 
     // 1. Update state from input and physics
     player.update();
+    enemies.forEach(enemy => enemy.update(platforms));
 
     // 2. Collision Detection and Response
     player.isGrounded = false;
@@ -100,6 +107,7 @@ function gameLoop() {
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     drawPlatforms(ctx);
     drawCoins(ctx);
+    drawEnemies(ctx);
     player.draw(ctx);
     drawUI(ctx);
 

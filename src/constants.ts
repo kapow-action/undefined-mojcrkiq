@@ -6,3 +6,4 @@ export const CANVAS_HEIGHT = 600;
 export const TILE_SIZE = 32;
 export const COIN_SIZE = 16;
 export const COIN_COLOR = 'gold';
+export const ENEMY_SPEED = 1;
