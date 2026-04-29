@@ -1,0 +1,113 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.6.1
+2 info using node@v24.11.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npmrc
+5 silly config load:file:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_38_29_992Z-
+10 verbose logfile /tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_38_29_992Z-debug-0.log
+11 silly logfile start cleaning logs, removing 1 files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 silly logfile done cleaning log files
+14 silly idealTree buildDeps
+15 silly reify moves {}
+16 silly audit bulk request {
+16 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+16 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+16 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+16 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+16 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-android-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.2' ],
+16 silly audit   '@types/estree': [ '1.0.8' ],
+16 silly audit   esbuild: [ '0.21.5' ],
+16 silly audit   fsevents: [ '2.3.3' ],
+16 silly audit   nanoid: [ '3.3.11' ],
+16 silly audit   picocolors: [ '1.1.1' ],
+16 silly audit   postcss: [ '8.5.12' ],
+16 silly audit   rollup: [ '4.60.2' ],
+16 silly audit   'source-map-js': [ '1.2.1' ],
+16 silly audit   typescript: [ '5.9.3' ],
+16 silly audit   vite: [ '5.4.21' ]
+16 silly audit }
+17 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 534ms
+18 silly audit report {
+18 silly audit report   esbuild: [
+18 silly audit report     {
+18 silly audit report       id: 1102341,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+18 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+18 silly audit report       severity: 'moderate',
+18 silly audit report       vulnerable_versions: '<=0.24.2',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     }
+18 silly audit report   ],
+18 silly audit report   vite: [
+18 silly audit report     {
+18 silly audit report       id: 1116229,
+18 silly audit report       url: 'https://github.com/advisories/GHSA-4w7w-66w2-5vf9',
+18 silly audit report       title: 'Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling',
+18 silly audit report       severity: 'moderate',
+18 silly audit report       vulnerable_versions: '<=6.4.1',
+18 silly audit report       cwe: [Array],
+18 silly audit report       cvss: [Object]
+18 silly audit report     }
+18 silly audit report   ]
+18 silly audit report }
+19 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+20 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+21 http cache https://registry.npmjs.org/esbuild 15ms (cache hit)
+22 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:885757 disposed:false
+23 http cache https://registry.npmjs.org/vite 22ms (cache hit)
+24 silly packumentCache corgi:https://registry.npmjs.org/vite set size:2234939 disposed:false
+25 verbose cwd /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp
+26 verbose os Darwin 24.5.0
+27 verbose node v24.11.0
+28 verbose npm  v11.6.1
+29 verbose exit 0
+30 info ok

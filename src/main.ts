@@ -1,9 +1,10 @@
 import './style.css';
 import { Player } from './player';
 import { initInputHandler } from './input';
-import { CANVAS_WIDTH, CANVAS_HEIGHT } from './constants';
-import { platforms } from './level';
+import { CANVAS_WIDTH, CANVAS_HEIGHT, COIN_SIZE } from './constants';
+import { platforms, coinPositions } from './level';
 import { Rect } from './types';
+import { Coin } from './coin';
 
 const canvas = document.getElementById('game-canvas') as HTMLCanvasElement;
 const ctx = canvas.getContext('2d');
@@ -18,9 +19,23 @@ canvas.height = CANVAS_HEIGHT;
 initInputHandler();
 
 const player = new Player(100, 100);
+let coins: Coin[] = coinPositions.map(pos => new Coin(pos.x, pos.y));
 
 function checkCollision(a: Rect, b: Rect): boolean {
     return a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
+}
+
+function checkCoinCollision() {
+    const playerRect = { ...player.position, width: player.width, height: player.height };
+    coins.forEach(coin => {
+        if (!coin.isCollected) {
+            const coinRect = { x: coin.x - coin.size / 2, y: coin.y - coin.size / 2, width: coin.size, height: coin.size };
+            if (checkCollision(playerRect, coinRect)) {
+                coin.isCollected = true;
+                player.score++;
+            }
+        }
+    });
 }
 
 function drawPlatforms(context: CanvasRenderingContext2D) {
@@ -30,52 +45,63 @@ function drawPlatforms(context: CanvasRenderingContext2D) {
     });
 }
 
+function drawCoins(context: CanvasRenderingContext2D) {
+    coins.forEach(coin => coin.draw(context));
+}
+
+function drawUI(context: CanvasRenderingContext2D) {
+    context.fillStyle = 'white';
+    context.font = '24px Arial';
+    context.fillText(`Coins: ${player.score}`, 20, 30);
+}
+
 function gameLoop() {
     if (!ctx) return;
 
-    // 1. Update state from input and physics (updates velocity)
+    // 1. Update state from input and physics
     player.update();
 
-    // --- 2. Collision Detection and Response ---
-
-    // Reset isGrounded flag. It will be set to true if a collision below the player is detected.
+    // 2. Collision Detection and Response
     player.isGrounded = false;
 
-    // A. Handle Horizontal Collision
+    // Horizontal Collision
     player.position.x += player.velocity.x;
     for (const platform of platforms) {
         const playerRect = { ...player.position, width: player.width, height: player.height };
         if (checkCollision(playerRect, platform)) {
-            if (player.velocity.x > 0) { // Moving right
-                player.position.x = platform.x - player.width;
-            } else if (player.velocity.x < 0) { // Moving left
-                player.position.x = platform.x + platform.width;
-            }
+            if (player.velocity.x > 0) { player.position.x = platform.x - player.width; }
+            else if (player.velocity.x < 0) { player.position.x = platform.x + platform.width; }
             player.velocity.x = 0;
-            break; // Assume one horizontal collision is enough
+            break;
         }
     }
 
-    // B. Handle Vertical Collision
+    // Vertical Collision
     player.position.y += player.velocity.y;
     for (const platform of platforms) {
         const playerRect = { ...player.position, width: player.width, height: player.height };
         if (checkCollision(playerRect, platform)) {
-            if (player.velocity.y > 0) { // Moving down (falling)
+            if (player.velocity.y > 0) {
                 player.position.y = platform.y - player.height;
                 player.isGrounded = true;
-            } else if (player.velocity.y < 0) { // Moving up (jumping)
+            } else if (player.velocity.y < 0) {
                 player.position.y = platform.y + platform.height;
             }
             player.velocity.y = 0;
-            break; // Assume one vertical collision is enough
+            break;
         }
     }
 
-    // --- 3. Drawing ---
+    // Coin Collision
+    checkCoinCollision();
+    coins = coins.filter(coin => !coin.isCollected);
+
+    // 3. Drawing
     ctx.clearRect(0, 0, canvas.width, canvas.height);
     drawPlatforms(ctx);
+    drawCoins(ctx);
     player.draw(ctx);
+    drawUI(ctx);
 
     requestAnimationFrame(gameLoop);
 }

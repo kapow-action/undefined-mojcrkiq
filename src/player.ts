@@ -7,6 +7,7 @@ export class Player {
     width: number;
     height: number;
     isGrounded: boolean;
+    score: number;
 
     constructor(x: number, y: number) {
         this.position = { x, y };
@@ -14,6 +15,7 @@ export class Player {
         this.width = 30;
         this.height = 50;
         this.isGrounded = false;
+        this.score = 0;
     }
 
     update() {
@@ -34,9 +36,6 @@ export class Player {
             this.velocity.y = -JUMP_FORCE;
             this.isGrounded = false;
         }
-        
-        // NOTE: Position is NOT updated here. The game loop in main.ts handles position updates
-        // and collision resolution, which is a more robust pattern.
     }
 
     draw(ctx: CanvasRenderingContext2D) {
