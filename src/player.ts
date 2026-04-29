@@ -17,7 +17,7 @@ export class Player {
     }
 
     update() {
-        // Horizontal movement
+        // Update horizontal velocity based on input
         if (inputState.left) {
             this.velocity.x = -PLAYER_SPEED;
         } else if (inputState.right) {
@@ -26,18 +26,17 @@ export class Player {
             this.velocity.x = 0;
         }
 
-        // Apply gravity
+        // Update vertical velocity based on gravity
         this.velocity.y += GRAVITY;
 
-        // Jumping
+        // Handle jump input
         if (inputState.jump && this.isGrounded) {
             this.velocity.y = -JUMP_FORCE;
             this.isGrounded = false;
         }
-
-        // Update position based on velocity
-        this.position.x += this.velocity.x;
-        this.position.y += this.velocity.y;
+        
+        // NOTE: Position is NOT updated here. The game loop in main.ts handles position updates
+        // and collision resolution, which is a more robust pattern.
     }
 
     draw(ctx: CanvasRenderingContext2D) {
