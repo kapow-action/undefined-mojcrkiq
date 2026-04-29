@@ -1,4 +1,4 @@
-import { GRAVITY, PLAYER_SPEED, JUMP_FORCE } from './constants';
+import { GRAVITY, PLAYER_SPEED, JUMP_FORCE, CANVAS_HEIGHT } from './constants';
 import { inputState } from './input';
 
 export class Player {
@@ -16,7 +16,7 @@ export class Player {
     this.onGround = false;
   }
 
-  update(ctx: CanvasRenderingContext2D) {
+  update() {
     // Handle horizontal movement
     if (inputState.left) {
       this.velocity.x = -PLAYER_SPEED;
@@ -41,8 +41,8 @@ export class Player {
     this.position.y += this.velocity.y;
 
     // Simple ground collision for now (replace with level collision later)
-    if (this.position.y + this.height >= ctx.canvas.height) {
-      this.position.y = ctx.canvas.height - this.height;
+    if (this.position.y + this.height >= CANVAS_HEIGHT) {
+      this.position.y = CANVAS_HEIGHT - this.height;
       this.velocity.y = 0;
       this.onGround = true;
     } else {

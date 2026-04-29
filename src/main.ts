@@ -2,6 +2,7 @@ import './style.css';
 import { Player } from './player';
 import { initInputHandler } from './input';
 import { CANVAS_WIDTH, CANVAS_HEIGHT } from './constants';
+import { drawLevel } from './level';
 
 const canvas = document.getElementById('game-canvas') as HTMLCanvasElement;
 const ctx = canvas.getContext('2d');
@@ -26,8 +27,11 @@ function gameLoop() {
   // Clear canvas
   ctx.clearRect(0, 0, canvas.width, canvas.height);
 
+  // Draw the level
+  drawLevel(ctx);
+
   // Update and Draw Player
-  player.update(ctx);
+  player.update();
   player.draw(ctx);
 
   // Continue loop
