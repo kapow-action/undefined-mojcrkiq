@@ -7,8 +7,8 @@
 6 silly config load:file:/usr/local/etc/npmrc
 7 verbose title npm run build
 8 verbose argv "run" "build"
-9 verbose logfile logs-max:10 dir:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_34_35_008Z-
-10 verbose logfile /tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_34_35_008Z-debug-0.log
+9 verbose logfile logs-max:10 dir:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_57_06_544Z-
+10 verbose logfile /tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_57_06_544Z-debug-0.log
 11 silly logfile start cleaning logs, removing 1 files
 12 silly logfile done cleaning log files
 13 verbose cwd /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp

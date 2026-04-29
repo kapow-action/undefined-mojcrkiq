@@ -1,4 +1,3 @@
-
 import { ENEMY_SPEED, GRAVITY, TILE_SIZE } from './constants';
 import { Rect } from './types';
 
@@ -9,6 +8,7 @@ export class Enemy {
     height: number;
     vx: number;
     vy: number;
+    active: boolean = true;
 
     constructor(x: number, y: number) {
         this.x = x;
@@ -20,6 +20,7 @@ export class Enemy {
     }
 
     update(platforms: Rect[]) {
+        if (!this.active) return;
         // X-axis movement and collision
         this.x += this.vx;
 
@@ -82,7 +83,8 @@ export class Enemy {
     }
 
     draw(ctx: CanvasRenderingContext2D) {
-        ctx.fillStyle = 'red';
+        if (!this.active) return;
+        ctx.fillStyle = '#a00'; // Darker red for enemies
         ctx.fillRect(this.x, this.y, this.width, this.height);
     }
 }
