@@ -1,42 +1,81 @@
 import './style.css';
 import { Player } from './player';
 import { initInputHandler } from './input';
-import { CANVAS_WIDTH, CANVAS_HEIGHT } from './constants';
-import { drawLevel } from './level';
+import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_SIZE } from './constants';
+import { platforms } from './level';
+import { Rect } from './types';
 
 const canvas = document.getElementById('game-canvas') as HTMLCanvasElement;
 const ctx = canvas.getContext('2d');
 
 if (!ctx) {
-  throw new Error("Could not get 2D rendering context from canvas.");
+    throw new Error('Could not get 2D rendering context from canvas.');
 }
 
-// Set canvas dimensions
 canvas.width = CANVAS_WIDTH;
 canvas.height = CANVAS_HEIGHT;
 
-// Initialize Input Handler
 initInputHandler();
 
-// Create Player
 const player = new Player(100, 100);
 
-
-function gameLoop() {
-  if(!ctx) return;
-  // Clear canvas
-  ctx.clearRect(0, 0, canvas.width, canvas.height);
-
-  // Draw the level
-  drawLevel(ctx);
-
-  // Update and Draw Player
-  player.update();
-  player.draw(ctx);
-
-  // Continue loop
-  requestAnimationFrame(gameLoop);
+function checkCollision(a: Rect, b: Rect): boolean {
+    return a.x < b.x + b.width && a.x + a.width > b.x && a.y < b.y + b.height && a.y + a.height > b.y;
 }
 
-// Start the game loop
+function drawPlatforms(context: CanvasRenderingContext2D) {
+    context.fillStyle = '#666';
+    platforms.forEach(platform => {
+        context.fillRect(platform.x, platform.y, platform.width, platform.height);
+    });
+}
+
+function gameLoop() {
+    if (!ctx) return;
+
+    // Update player from input and apply gravity
+    player.update();
+
+    // Reset isGrounded before collision checks
+    player.isGrounded = false;
+
+    // --- Collision Detection and Response ---
+
+    // 1. Horizontal Collision
+    player.position.x += player.velocity.x;
+    for (const platform of platforms) {
+        if (checkCollision({ ...player.position, width: player.width, height: player.height }, platform)) {
+            if (player.velocity.x > 0) { // Moving right
+                player.position.x = platform.x - player.width;
+            } else if (player.velocity.x < 0) { // Moving left
+                player.position.x = platform.x + platform.width;
+            }
+            player.velocity.x = 0;
+            break; // Exit after first horizontal collision
+        }
+    }
+
+    // 2. Vertical Collision
+    player.position.y += player.velocity.y;
+    for (const platform of platforms) {
+        if (checkCollision({ ...player.position, width: player.width, height: player.height }, platform)) {
+            if (player.velocity.y > 0) { // Moving down
+                player.position.y = platform.y - player.height;
+                player.isGrounded = true; 
+            } else if (player.velocity.y < 0) { // Moving up
+                player.position.y = platform.y + platform.height;
+            }
+            player.velocity.y = 0;
+            break; // Exit after first vertical collision
+        }
+    }
+
+    // --- Drawing ---
+    ctx.clearRect(0, 0, canvas.width, canvas.height);
+    drawPlatforms(ctx);
+    player.draw(ctx);
+
+    requestAnimationFrame(gameLoop);
+}
+
 requestAnimationFrame(gameLoop);

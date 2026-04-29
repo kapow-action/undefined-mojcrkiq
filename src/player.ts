@@ -1,57 +1,47 @@
-import { GRAVITY, PLAYER_SPEED, JUMP_FORCE, CANVAS_HEIGHT } from './constants';
+import { PLAYER_SPEED, JUMP_FORCE, GRAVITY } from './constants';
 import { inputState } from './input';
 
 export class Player {
-  position: { x: number; y: number };
-  velocity: { x: number; y: number };
-  width: number;
-  height: number;
-  onGround: boolean;
+    position: { x: number; y: number };
+    velocity: { x: number; y: number };
+    width: number;
+    height: number;
+    isGrounded: boolean;
 
-  constructor(x: number, y: number) {
-    this.position = { x, y };
-    this.velocity = { x: 0, y: 0 };
-    this.width = 30;
-    this.height = 50;
-    this.onGround = false;
-  }
-
-  update() {
-    // Handle horizontal movement
-    if (inputState.left) {
-      this.velocity.x = -PLAYER_SPEED;
-    } else if (inputState.right) {
-      this.velocity.x = PLAYER_SPEED;
-    } else {
-      // Decelerate
-      this.velocity.x *= 0.9;
+    constructor(x: number, y: number) {
+        this.position = { x, y };
+        this.velocity = { x: 0, y: 0 };
+        this.width = 30;
+        this.height = 50;
+        this.isGrounded = false;
     }
 
-    // Handle jumping
-    if (inputState.jump && this.onGround) {
-      this.velocity.y = -JUMP_FORCE;
-      this.onGround = false;
+    update() {
+        // Horizontal movement
+        if (inputState.left) {
+            this.velocity.x = -PLAYER_SPEED;
+        } else if (inputState.right) {
+            this.velocity.x = PLAYER_SPEED;
+        } else {
+            this.velocity.x = 0;
+        }
+
+        // Apply gravity
+        this.velocity.y += GRAVITY;
+
+        // Jumping
+        if (inputState.jump && this.isGrounded) {
+            this.velocity.y = -JUMP_FORCE;
+            this.isGrounded = false;
+        }
+
+        // Update position based on velocity
+        this.position.x += this.velocity.x;
+        this.position.y += this.velocity.y;
     }
 
-    // Apply gravity
-    this.velocity.y += GRAVITY;
-
-    // Update position
-    this.position.x += this.velocity.x;
-    this.position.y += this.velocity.y;
-
-    // Simple ground collision for now (replace with level collision later)
-    if (this.position.y + this.height >= CANVAS_HEIGHT) {
-      this.position.y = CANVAS_HEIGHT - this.height;
-      this.velocity.y = 0;
-      this.onGround = true;
-    } else {
-        this.onGround = false;
+    draw(ctx: CanvasRenderingContext2D) {
+        ctx.fillStyle = 'red';
+        ctx.fillRect(this.position.x, this.position.y, this.width, this.height);
     }
-  }
-
-  draw(ctx: CanvasRenderingContext2D) {
-    ctx.fillStyle = 'red';
-    ctx.fillRect(this.position.x, this.position.y, this.width, this.height);
-  }
 }
