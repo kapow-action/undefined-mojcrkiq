@@ -1,6 +1,6 @@
 import './style.css';
 import { Player } from './player';
-import { initInputHandler } from './input';
+import { initInputHandler, inputState } from './input';
 import { CANVAS_WIDTH, CANVAS_HEIGHT, TILE_SIZE } from './constants';
 import { platforms, coinPositions, enemyPositions, goalPosition } from './level';
 import { Rect } from './types';
@@ -40,6 +40,7 @@ function initializeGame() {
 
 
 function checkEnemyCollisions() {
+    if (!player) return;
     const playerRect = { ...player.position, width: player.width, height: player.height };
     for (const enemy of enemies) {
         if (!enemy.active) continue;
@@ -60,6 +61,7 @@ function checkEnemyCollisions() {
 }
 
 function checkWinLossConditions() {
+    if (!player) return;
     // Loss condition: falling out of the world
     if (player.position.y > CANVAS_HEIGHT) {
         gameState.phase = GamePhase.LOST;
@@ -103,11 +105,19 @@ function drawUI(context: CanvasRenderingContext2D) {
     if (gameState.phase === GamePhase.WON) {
         context.font = '48px Arial';
         context.fillStyle = 'green';
-        context.fillText('You Won!', canvas.width / 2 - 100, canvas.height / 2);
+        context.textAlign = 'center';
+        context.fillText('You Won!', canvas.width / 2, canvas.height / 2 - 40);
+        context.font = '24px Arial';
+        context.fillText('Press R to Restart', canvas.width / 2, canvas.height / 2);
+        context.textAlign = 'left';
     } else if (gameState.phase === GamePhase.LOST) {
         context.font = '48px Arial';
         context.fillStyle = 'red';
-        context.fillText('Game Over', canvas.width / 2 - 120, canvas.height / 2);
+        context.textAlign = 'center';
+        context.fillText('Game Over', canvas.width / 2, canvas.height / 2 - 40);
+        context.font = '24px Arial';
+        context.fillText('Press R to Restart', canvas.width / 2, canvas.height / 2);
+        context.textAlign = 'left';
     }
 }
 
@@ -166,6 +176,10 @@ function gameLoop() {
         // Enemy and game state collisions
         checkEnemyCollisions();
         checkWinLossConditions();
+    } else if (gameState.phase === GamePhase.WON || gameState.phase === GamePhase.LOST) {
+        if (inputState.restart) {
+            initializeGame();
+        }
     }
 
 

@@ -7,8 +7,8 @@
 6 silly config load:file:/usr/local/etc/npmrc
 7 verbose title npm install
 8 verbose argv "install"
-9 verbose logfile logs-max:10 dir:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_38_29_992Z-
-10 verbose logfile /tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_38_29_992Z-debug-0.log
+9 verbose logfile logs-max:10 dir:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T01_01_56_923Z-
+10 verbose logfile /tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T01_01_56_923Z-debug-0.log
 11 silly logfile start cleaning logs, removing 1 files
 12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
 13 silly logfile done cleaning log files
@@ -74,7 +74,7 @@
 16 silly audit   typescript: [ '5.9.3' ],
 16 silly audit   vite: [ '5.4.21' ]
 16 silly audit }
-17 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 534ms
+17 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 375ms
 18 silly audit report {
 18 silly audit report   esbuild: [
 18 silly audit report     {
