@@ -1,0 +1,12 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.6.1
+2 info using node@v24.11.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npmrc
+5 silly config load:file:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm run dev
+8 verbose argv "run" "dev"
+9 verbose logfile logs-max:10 dir:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_19_56_498Z-
+10 verbose logfile /tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_19_56_498Z-debug-0.log
+11 silly logfile done cleaning log files

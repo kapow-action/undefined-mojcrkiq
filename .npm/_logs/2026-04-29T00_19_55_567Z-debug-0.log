@@ -1,0 +1,345 @@
+0 verbose cli /usr/local/bin/node /usr/local/bin/npm
+1 info using npm@11.6.1
+2 info using node@v24.11.0
+3 silly config load:file:/usr/local/lib/node_modules/npm/npmrc
+4 silly config load:file:/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npmrc
+5 silly config load:file:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npmrc
+6 silly config load:file:/usr/local/etc/npmrc
+7 verbose title npm install
+8 verbose argv "install"
+9 verbose logfile logs-max:10 dir:/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_19_55_567Z-
+10 verbose logfile /tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/.npm/_logs/2026-04-29T00_19_55_567Z-debug-0.log
+11 silly logfile done cleaning log files
+12 silly packumentCache heap:4496293888 maxSize:1124073472 maxEntrySize:562036736
+13 verbose shrinkwrap failed to load node_modules/.package-lock.json out of date, updated: node_modules
+14 silly idealTree buildDeps
+15 silly reify moves {}
+16 silly audit bulk request {
+16 silly audit   '@esbuild/aix-ppc64': [ '0.21.5' ],
+16 silly audit   '@esbuild/android-arm': [ '0.21.5' ],
+16 silly audit   '@esbuild/android-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/android-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/darwin-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/darwin-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/freebsd-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/freebsd-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-arm': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-ia32': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-loong64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-mips64el': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-ppc64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-riscv64': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-s390x': [ '0.21.5' ],
+16 silly audit   '@esbuild/linux-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/netbsd-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/openbsd-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/sunos-x64': [ '0.21.5' ],
+16 silly audit   '@esbuild/win32-arm64': [ '0.21.5' ],
+16 silly audit   '@esbuild/win32-ia32': [ '0.21.5' ],
+16 silly audit   '@esbuild/win32-x64': [ '0.21.5' ],
+16 silly audit   '@rollup/rollup-android-arm-eabi': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-android-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-darwin-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-darwin-x64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-freebsd-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-freebsd-x64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm-gnueabihf': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm-musleabihf': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-arm64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-loong64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-loong64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-ppc64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-ppc64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-riscv64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-riscv64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-s390x-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-x64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-linux-x64-musl': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-openbsd-x64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-openharmony-arm64': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-arm64-msvc': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-ia32-msvc': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-x64-gnu': [ '4.60.2' ],
+16 silly audit   '@rollup/rollup-win32-x64-msvc': [ '4.60.2' ],
+16 silly audit   '@types/estree': [ '1.0.8' ],
+16 silly audit   esbuild: [ '0.21.5' ],
+16 silly audit   fsevents: [ '2.3.3' ],
+16 silly audit   nanoid: [ '3.3.11' ],
+16 silly audit   picocolors: [ '1.1.1' ],
+16 silly audit   postcss: [ '8.5.12' ],
+16 silly audit   rollup: [ '4.60.2' ],
+16 silly audit   'source-map-js': [ '1.2.1' ],
+16 silly audit   typescript: [ '5.9.3' ],
+16 silly audit   vite: [ '5.4.21' ]
+16 silly audit }
+17 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-x64-msvc
+18 silly reify mark deleted [
+18 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-x64-msvc'
+18 silly reify ]
+19 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-x64-gnu
+20 silly reify mark deleted [
+20 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-x64-gnu'
+20 silly reify ]
+21 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-ia32-msvc
+22 silly reify mark deleted [
+22 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-ia32-msvc'
+22 silly reify ]
+23 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-arm64-msvc
+24 silly reify mark deleted [
+24 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-win32-arm64-msvc'
+24 silly reify ]
+25 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-openharmony-arm64
+26 silly reify mark deleted [
+26 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-openharmony-arm64'
+26 silly reify ]
+27 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-openbsd-x64
+28 silly reify mark deleted [
+28 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-openbsd-x64'
+28 silly reify ]
+29 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-x64-musl
+30 silly reify mark deleted [
+30 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-x64-musl'
+30 silly reify ]
+31 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-x64-gnu
+32 silly reify mark deleted [
+32 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-x64-gnu'
+32 silly reify ]
+33 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-s390x-gnu
+34 silly reify mark deleted [
+34 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-s390x-gnu'
+34 silly reify ]
+35 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-riscv64-musl
+36 silly reify mark deleted [
+36 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-riscv64-musl'
+36 silly reify ]
+37 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-riscv64-gnu
+38 silly reify mark deleted [
+38 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-riscv64-gnu'
+38 silly reify ]
+39 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-ppc64-musl
+40 silly reify mark deleted [
+40 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-ppc64-musl'
+40 silly reify ]
+41 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-ppc64-gnu
+42 silly reify mark deleted [
+42 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-ppc64-gnu'
+42 silly reify ]
+43 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-loong64-musl
+44 silly reify mark deleted [
+44 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-loong64-musl'
+44 silly reify ]
+45 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-loong64-gnu
+46 silly reify mark deleted [
+46 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-loong64-gnu'
+46 silly reify ]
+47 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm64-musl
+48 silly reify mark deleted [
+48 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm64-musl'
+48 silly reify ]
+49 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm64-gnu
+50 silly reify mark deleted [
+50 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm64-gnu'
+50 silly reify ]
+51 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm-musleabihf
+52 silly reify mark deleted [
+52 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm-musleabihf'
+52 silly reify ]
+53 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm-gnueabihf
+54 silly reify mark deleted [
+54 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-linux-arm-gnueabihf'
+54 silly reify ]
+55 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-freebsd-x64
+56 silly reify mark deleted [
+56 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-freebsd-x64'
+56 silly reify ]
+57 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-freebsd-arm64
+58 silly reify mark deleted [
+58 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-freebsd-arm64'
+58 silly reify ]
+59 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-darwin-x64
+60 silly reify mark deleted [
+60 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-darwin-x64'
+60 silly reify ]
+61 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-android-arm64
+62 silly reify mark deleted [
+62 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-android-arm64'
+62 silly reify ]
+63 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-android-arm-eabi
+64 silly reify mark deleted [
+64 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@rollup/rollup-android-arm-eabi'
+64 silly reify ]
+65 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/win32-x64
+66 silly reify mark deleted [
+66 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/win32-x64'
+66 silly reify ]
+67 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/win32-ia32
+68 silly reify mark deleted [
+68 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/win32-ia32'
+68 silly reify ]
+69 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/win32-arm64
+70 silly reify mark deleted [
+70 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/win32-arm64'
+70 silly reify ]
+71 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/sunos-x64
+72 silly reify mark deleted [
+72 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/sunos-x64'
+72 silly reify ]
+73 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/openbsd-x64
+74 silly reify mark deleted [
+74 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/openbsd-x64'
+74 silly reify ]
+75 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/netbsd-x64
+76 silly reify mark deleted [
+76 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/netbsd-x64'
+76 silly reify ]
+77 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-x64
+78 silly reify mark deleted [
+78 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-x64'
+78 silly reify ]
+79 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-s390x
+80 silly reify mark deleted [
+80 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-s390x'
+80 silly reify ]
+81 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-riscv64
+82 silly reify mark deleted [
+82 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-riscv64'
+82 silly reify ]
+83 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-ppc64
+84 silly reify mark deleted [
+84 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-ppc64'
+84 silly reify ]
+85 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-mips64el
+86 silly reify mark deleted [
+86 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-mips64el'
+86 silly reify ]
+87 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-loong64
+88 silly reify mark deleted [
+88 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-loong64'
+88 silly reify ]
+89 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-ia32
+90 silly reify mark deleted [
+90 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-ia32'
+90 silly reify ]
+91 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-arm64
+92 silly reify mark deleted [
+92 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-arm64'
+92 silly reify ]
+93 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-arm
+94 silly reify mark deleted [
+94 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/linux-arm'
+94 silly reify ]
+95 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/freebsd-x64
+96 silly reify mark deleted [
+96 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/freebsd-x64'
+96 silly reify ]
+97 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/freebsd-arm64
+98 silly reify mark deleted [
+98 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/freebsd-arm64'
+98 silly reify ]
+99 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/darwin-x64
+100 silly reify mark deleted [
+100 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/darwin-x64'
+100 silly reify ]
+101 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/android-x64
+102 silly reify mark deleted [
+102 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/android-x64'
+102 silly reify ]
+103 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/android-arm64
+104 silly reify mark deleted [
+104 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/android-arm64'
+104 silly reify ]
+105 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/android-arm
+106 silly reify mark deleted [
+106 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/android-arm'
+106 silly reify ]
+107 verbose reify failed optional dependency /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/aix-ppc64
+108 silly reify mark deleted [
+108 silly reify   '/private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp/node_modules/@esbuild/aix-ppc64'
+108 silly reify ]
+109 http cache fsevents@https://registry.npmjs.org/fsevents/-/fsevents-2.3.3.tgz 0ms (cache hit)
+110 http fetch POST 200 https://registry.npmjs.org/-/npm/v1/security/advisories/bulk 394ms
+111 silly audit report {
+111 silly audit report   esbuild: [
+111 silly audit report     {
+111 silly audit report       id: 1102341,
+111 silly audit report       url: 'https://github.com/advisories/GHSA-67mh-4wv8-2f99',
+111 silly audit report       title: 'esbuild enables any website to send any requests to the development server and read the response',
+111 silly audit report       severity: 'moderate',
+111 silly audit report       vulnerable_versions: '<=0.24.2',
+111 silly audit report       cwe: [Array],
+111 silly audit report       cvss: [Object]
+111 silly audit report     }
+111 silly audit report   ],
+111 silly audit report   vite: [
+111 silly audit report     {
+111 silly audit report       id: 1116229,
+111 silly audit report       url: 'https://github.com/advisories/GHSA-4w7w-66w2-5vf9',
+111 silly audit report       title: 'Vite Vulnerable to Path Traversal in Optimized Deps `.map` Handling',
+111 silly audit report       severity: 'moderate',
+111 silly audit report       vulnerable_versions: '<=6.4.1',
+111 silly audit report       cwe: [Array],
+111 silly audit report       cvss: [Object]
+111 silly audit report     }
+111 silly audit report   ]
+111 silly audit report }
+112 silly packumentCache corgi:https://registry.npmjs.org/esbuild cache-miss
+113 silly packumentCache corgi:https://registry.npmjs.org/vite cache-miss
+114 http fetch GET 200 https://registry.npmjs.org/esbuild 72ms (cache revalidated)
+115 silly packumentCache corgi:https://registry.npmjs.org/esbuild set size:885757 disposed:false
+116 http fetch GET 200 https://registry.npmjs.org/vite 230ms (cache revalidated)
+117 silly packumentCache corgi:https://registry.npmjs.org/vite set size:2234939 disposed:false
+118 silly ADD node_modules/fsevents
+119 silly ADD node_modules/@rollup/rollup-win32-x64-msvc
+120 silly ADD node_modules/@rollup/rollup-win32-x64-gnu
+121 silly ADD node_modules/@rollup/rollup-win32-ia32-msvc
+122 silly ADD node_modules/@rollup/rollup-win32-arm64-msvc
+123 silly ADD node_modules/@rollup/rollup-openharmony-arm64
+124 silly ADD node_modules/@rollup/rollup-openbsd-x64
+125 silly ADD node_modules/@rollup/rollup-linux-x64-musl
+126 silly ADD node_modules/@rollup/rollup-linux-x64-gnu
+127 silly ADD node_modules/@rollup/rollup-linux-s390x-gnu
+128 silly ADD node_modules/@rollup/rollup-linux-riscv64-musl
+129 silly ADD node_modules/@rollup/rollup-linux-riscv64-gnu
+130 silly ADD node_modules/@rollup/rollup-linux-ppc64-musl
+131 silly ADD node_modules/@rollup/rollup-linux-ppc64-gnu
+132 silly ADD node_modules/@rollup/rollup-linux-loong64-musl
+133 silly ADD node_modules/@rollup/rollup-linux-loong64-gnu
+134 silly ADD node_modules/@rollup/rollup-linux-arm64-musl
+135 silly ADD node_modules/@rollup/rollup-linux-arm64-gnu
+136 silly ADD node_modules/@rollup/rollup-linux-arm-musleabihf
+137 silly ADD node_modules/@rollup/rollup-linux-arm-gnueabihf
+138 silly ADD node_modules/@rollup/rollup-freebsd-x64
+139 silly ADD node_modules/@rollup/rollup-freebsd-arm64
+140 silly ADD node_modules/@rollup/rollup-darwin-x64
+141 silly ADD node_modules/@rollup/rollup-android-arm64
+142 silly ADD node_modules/@rollup/rollup-android-arm-eabi
+143 silly ADD node_modules/@esbuild/win32-x64
+144 silly ADD node_modules/@esbuild/win32-ia32
+145 silly ADD node_modules/@esbuild/win32-arm64
+146 silly ADD node_modules/@esbuild/sunos-x64
+147 silly ADD node_modules/@esbuild/openbsd-x64
+148 silly ADD node_modules/@esbuild/netbsd-x64
+149 silly ADD node_modules/@esbuild/linux-x64
+150 silly ADD node_modules/@esbuild/linux-s390x
+151 silly ADD node_modules/@esbuild/linux-riscv64
+152 silly ADD node_modules/@esbuild/linux-ppc64
+153 silly ADD node_modules/@esbuild/linux-mips64el
+154 silly ADD node_modules/@esbuild/linux-loong64
+155 silly ADD node_modules/@esbuild/linux-ia32
+156 silly ADD node_modules/@esbuild/linux-arm64
+157 silly ADD node_modules/@esbuild/linux-arm
+158 silly ADD node_modules/@esbuild/freebsd-x64
+159 silly ADD node_modules/@esbuild/freebsd-arm64
+160 silly ADD node_modules/@esbuild/darwin-x64
+161 silly ADD node_modules/@esbuild/android-x64
+162 silly ADD node_modules/@esbuild/android-arm64
+163 silly ADD node_modules/@esbuild/android-arm
+164 silly ADD node_modules/@esbuild/aix-ppc64
+165 verbose cwd /private/tmp/kapow/cmojak2vd00qrhz7hb0t9owpp
+166 verbose os Darwin 24.5.0
+167 verbose node v24.11.0
+168 verbose npm  v11.6.1
+169 verbose exit 0
+170 info ok

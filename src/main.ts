@@ -1,4 +1,7 @@
-import './style.css'
+import './style.css';
+import { Player } from './player';
+import { initInputHandler } from './input';
+import { CANVAS_WIDTH, CANVAS_HEIGHT } from './constants';
 
 const canvas = document.getElementById('game-canvas') as HTMLCanvasElement;
 const ctx = canvas.getContext('2d');
@@ -8,32 +11,24 @@ if (!ctx) {
 }
 
 // Set canvas dimensions
-canvas.width = 800;
-canvas.height = 600;
+canvas.width = CANVAS_WIDTH;
+canvas.height = CANVAS_HEIGHT;
 
-const player = {
-  x: 50,
-  y: 50,
-  width: 50,
-  height: 50,
-  color: 'blue'
-};
+// Initialize Input Handler
+initInputHandler();
 
-function drawPlayer() {
-  if(ctx){
-    ctx.fillStyle = player.color;
-    ctx.fillRect(player.x, player.y, player.width, player.height);
-  }
-}
+// Create Player
+const player = new Player(100, 100);
+
 
 function gameLoop() {
-  if(ctx){
-    // Clear canvas
-    ctx.clearRect(0, 0, canvas.width, canvas.height);
+  if(!ctx) return;
+  // Clear canvas
+  ctx.clearRect(0, 0, canvas.width, canvas.height);
 
-    // Draw player
-    drawPlayer();
-  }
+  // Update and Draw Player
+  player.update(ctx);
+  player.draw(ctx);
 
   // Continue loop
   requestAnimationFrame(gameLoop);
